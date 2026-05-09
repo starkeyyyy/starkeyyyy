@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=050505&secondaryColor=1a1a1a&height=220&msection=header&text=Tanishq%20%7C%20Starkey&fontSize=70&fontColor=ffffff&animation=twinkling&desc=Fullstack%20%7C%20AI%20Engineer%20%7C%20Linux%20Enthusiast&descSize=20&descAlignY=75&descColor=888888" width="100%" alt="Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=050505&secondaryColor=1a1a1a&height=200&msection=header&text=Tanishq%20%7C%20Starkey&fontSize=70&fontColor=ffffff&animation=twinkling&desc=Fullstack%20%7C%20AI%20Engineer%20%7C%20Linux%20Enthusiast&descSize=20&descAlignY=80&descColor=888888" width="100%" alt="Banner"/>
 
   [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1000&color=ffffff&center=true&vCenter=true&width=500&lines=Architecting+Intelligence;Fullstack+Systems+Development;Linux+Optimization;Real-time+Communication)](https://git.io/typing-svg)
 </div>
@@ -67,8 +67,8 @@ I am a **Fullstack Developer and AI Researcher** specializing in high-performanc
 
 ## 🌐 Connectivity
 <div align="center">
-  <a href="https://linkedin.com/in/aadhya-sharma-contactaadhya"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:aadhya2208@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/tanishq-gupta-214954278"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:tanishqgupta013@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </div>
 
 <div align="center">
